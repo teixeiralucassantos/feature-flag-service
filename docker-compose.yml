@@ -1,0 +1,10 @@
+services:
+  feature-flags:
+    build: .
+    ports:
+      - "8008:8008"
+    volumes:
+      - flags-data:/app/data
+
+volumes:
+  flags-data:
